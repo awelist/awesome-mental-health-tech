@@ -61,6 +61,7 @@ Tools, platform infrastructure, and assessment engines designed for mental healt
 
 ### Outcome Tracking & Assessments
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-PHI clinical reference suite featuring browser-private PHQ-9, GAD-7, MDQ, and AUDIT-C behavioral health screeners alongside 56 additional clinical calculators (60/60 via zero-auth Remote MCP), 52 health quizzes, and 15-language educational guides.
 - [PHQ-9 & GAD-7 Engine](https://github.com/assessment-tools) — Programmatic libraries for parsing, scoring, and tracking PHQ-9 (depression) and GAD-7 (anxiety) assessment trends.
 
 ## Related Awesome Lists
